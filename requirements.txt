@@ -1,0 +1,8 @@
+numpy
+opencv-python
+scikit-learn      # team-color clustering (K-Means/GMM)
+scikit-image      # Lab color-space conversion, color distance
+pyyaml            # config files
+pydantic          # config schema/validation
+pytest            # tests
+tqdm              # progress bars for video/frame loops
