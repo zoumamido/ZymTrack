@@ -6,3 +6,5 @@ pyyaml            # config files
 pydantic          # config schema/validation
 pytest            # tests
 tqdm              # progress bars for video/frame loops
+roboflow          # downloading the datasets
+python-dotenv     # load the .env variables in code
